@@ -1,0 +1,22 @@
+{
+  "name": "trust-platform-frontend",
+  "version": "1.0.0",
+  "description": "Trust Platform Frontend — Portfolio 4 (BA) + Portfolio 6 (PM)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev":     "vite",
+    "build":   "vite build",
+    "preview": "vite preview",
+    "lint":    "eslint src --ext .jsx,.js"
+  },
+  "dependencies": {
+    "react":     "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint":               "^9.17.0",
+    "vite":                 "^6.3.5"
+  }
+}
